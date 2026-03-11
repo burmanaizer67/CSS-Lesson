@@ -1,0 +1,341 @@
+body {
+    background-color: lightgray;
+} 
+
+nav {
+    background-color: darkblue;
+    padding: 10px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+nav li {
+    display: inline;
+    margin: 0 10px;
+}   
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+    
+}
+nav a:hover {
+    text-decoration: underline;
+}
+nav a.active {
+    font-weight: bold;
+}
+nav a:visited {
+    color: lightblue;
+}
+nav a:visited:hover {
+    color: white;
+}
+
+  
+h1 {
+    color: red;
+    font-size: 40px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    background-color: white;
+    transition: transform 0.3s ease;
+}
+h2.subheading {
+    color: green;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;      
+}
+
+p { 
+    color: blue;
+    font-size: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 20px;
+    padding: 0% 10px;       
+}
+.gallery-images {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px; /* space between images */
+    flex-wrap: wrap; /* allows wrapping on smaller screens */
+}
+.gallery-images a {
+    display: inline-block;
+}
+.gallery-images img {
+    border-radius: 15px; /* Makes image corners rounded */
+    transition: box-shadow 0.3s;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+}
+.gallery-images img {
+    border-radius: 15px; /* Makes image corners rounded */
+    border: 3px solid #333; /* Adds a border around images */
+    transition: box-shadow 0.3s, transform 0.3s;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+}
+img:hover {
+    transform: scale(1.05);
+}
+/* Add to CSS/main.css */
+.gallery-item {
+    width: 300px;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    border: 3px solid #333;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    position: relative;
+    margin-bottom: 10px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+.gallery-item:hover {
+    transform: scale(1.05);
+}
+.gallery-label {
+    background: transparent;
+    color: wheat;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 10px;
+    margin-top: 15px;
+    text-align: center;
+}  
+
+main {
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+    margin: 20px auto;
+    max-width: 800px;
+}
+header {
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+header h1 {
+    color: darkblue;
+    font-size: 36px;
+    margin: 0;
+}
+header h2 {
+    color: darkgreen;
+    font-size: 24px;                    
+    margin: 10px 0;
+}
+
+footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    bottom: 0; 
+    margin-top: 20px; 
+    position: relative;  
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.5);
+}
+footer p {
+    text-align: center;
+    color: white;
+    margin: 0;
+    font-size: 16px;
+}
+textarea {
+    width: 95%;
+    height: 150px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid darkblue;
+    border-radius: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    resize: vertical;
+}
+textarea:focus {
+    border-color: darkgreen;
+    box-shadow: 0 0 5px darkgreen;
+}
+button {
+    background-color: darkblue;                         
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;                     
+    cursor: pointer;
+    font-size: 16px;            
+    transition: background-color 0.3s ease;
+}
+button:hover {          
+    background-color: darkgreen;
+}
+button:active {
+    background-color: darkred;      
+    transform: scale(0.95);
+}
+button:disabled {               
+    background-color: lightgray;
+    color: darkgray;
+    cursor: not-allowed;
+}
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;             
+    border: 2px solid darkblue;
+    border-radius: 5px;         
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3); 
+    font-size: 16px;
+}
+input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+    border-color: darkgreen;
+    box-shadow: 0 0 5px darkgreen;
+}
+label {
+    display: block; 
+    margin: 10px 0;         
+    font-size: 18px;
+    color: darkblue;
+}
+form {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+@media (max-width: 600px) {
+    body {
+        font-size: 14px;
+    }
+    nav a {
+        font-size: 16px;
+    }
+    h1 {
+        font-size: 32px;
+    }
+    h2.subheading {
+        font-size: 24px;
+    }
+    p {
+        font-size: 16px;
+    }
+    img {
+        width: 100%;
+        height: auto;
+    }
+    main {
+        padding: 10px;
+    }
+    header, footer {
+        padding: 10px;
+    }
+    textarea {
+        height: 100px;
+    }
+    button {
+        font-size: 14px;
+        padding: 8px 16px;
+    }
+    input[type="text"], input[type="email"], input[type="password"] {
+        font-size: 14px;
+        padding: 8px;
+    }
+    label {
+        font-size: 16px;
+    }
+    form {
+        padding: 15px;
+    }
+}
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #121212;
+        color: #e0e0e0;
+    }
+    nav {
+        background-color: #1e1e1e;
+    }
+    nav a {
+        color: #bb86fc;
+    }
+    nav a:hover {
+        color: #3700b3;
+    }           
+    h1, h2.subheading {
+        color: #bb86fc;
+    }
+    p {
+        color: #e0e0e0;
+    }                                                   
+    img {
+        border: 5px solid #bb86fc;
+    }
+    main, header, footer {
+        background-color: #1e1e1e;
+        color: #e0e0e0;
+    }
+    header h1, header h2 {  
+        color: #bb86fc;
+    }
+    footer {
+        color: #e0e0e0;
+    }
+    textarea, input[type="text"], input[type="email"], input[type="password"] {
+        background-color: #121212;
+        color: #e0e0e0;
+        border: 2px solid #bb86fc;
+    }                   
+    textarea:focus, input[type="text"]:focus, input[type="email"]:focus, input[type="password"]:focus {
+        border-color: #3700b3;
+        box-shadow: 0 0 5px #3700b3;
+    }
+    button {
+        background-color: #bb86fc;
+        color: #121212;
+    }
+    button:hover {
+        background-color: #3700b3;
+    }
+    button:active {
+        background-color: #6200ea;
+    }
+    button:disabled {
+        background-color: #1e1e1e;
+        color: #616161;
+    }
+}
+@font-face {
+    font-family: 'CustomFont';
+    src: url('../fonts/CustomFont.woff2') format('woff2'),              
+            url('../fonts/CustomFont.woff') format('woff');                 
+    font-weight: normal;
+    font-style: normal;
+}
+body, h1, h2, p {
+    font-family: 'CustomFont', Arial, sans-serif;
+}                   

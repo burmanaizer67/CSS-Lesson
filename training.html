@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training</title>
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+    <nav>
+        <h1>Outlaws Trotting Club</h1>
+    </nav>
+
+    <h2 class="subheading">Träning</h2>
+    <p>Fyll i de pass du önskar delta i.</p>
+
+    <form action="#" method="post">
+        <label for="trainingdate">Datum för träning:</label><br>
+        <input type="date" id="trainingdate" name="trainingdate"><br><br>
+        <label for="trainingtime">Tid för träning:</label><br>
+        <input type="time" id="trainingtime" name="trainingtime"><br><br>
+        <label for="trainingtype">Typ av träning:</label><br>
+        <input type="text" id="trainingtype" name="trainingtype" placeholder="Exempel: Intervallträning"><br><br>
+        <label for="location">Plats:</label><br>
+        <input type="text" id="location" name="location" placeholder="Exempel: Banan"><br><br>
+        <input type="submit" value="Lägg till träning">
+    </form>
+
+    <h3>Planerade Träningspass</h3>
+    <p>Här är en lista över kommande träningspass:</p>
+    <p>Observera att tider och platser kan ändras. Håll utkik på vår hemsida för uppdateringar.</p>
+    <p>För att boka ett träningspass, vänligen kontakta oss via vårt kontaktformulär.</p>
+    <p>Vi ser fram emot att träna tillsammans!</p>
+    <p>För mer information, besök vår <a href="services.html">tjänstesida</a>.</p>
+
+    <table border="1" style="margin:auto; width:60%; text-align:center; border-collapse:collapse;">
+        <thead>
+            <tr>
+                <th>Datum</th>
+                <th>Tid</th>
+                <th>Träningspass</th>
+                <th>Plats</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>10 augusti 2025</td>
+                <td>10:00</td>
+                <td>Intervallträning</td>
+                <td>Banan</td>
+            </tr>
+            <tr>
+                <td>12 augusti 2025</td>
+                <td>14:00</td>
+                <td>Skogstur</td>
+                <td>Skogen</td>
+            </tr>
+            <tr>
+                <td>15 augusti 2025</td>
+                <td>09:00</td>
+                <td>Teknikträning</td>
+                <td>Hemma</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <footer>
+        <p>&copy; 2025 The Outlaws Club</p>
+    </footer>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        nav {
+            background-color: #333;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+        nav h1 {
+            margin: 0;
+        }
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+        form label {
+            display: block;
+            margin-bottom: 5px;
+        }
+        form input[type="text"],
+        form input[type="date"],
+        form input[type="time"] {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        form input[type="submit"] {
+            background-color: #28a745;
+            color: #fff;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        form input[type="submit"]:hover {
+            background-color: #218838;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #777;
+            font-size: 0.9em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        tbody tr:hover {
+            background-color: #f1f1f1;
+        }
+    </style>
+</body>
+</html>

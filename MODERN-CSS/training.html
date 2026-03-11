@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Träning | Outlaws Trotting Club</title>
+    <link rel="stylesheet" href="CSS/main.css">
+</head>
+<body>
+    <div class="bg-shape bg-shape-1" aria-hidden="true"></div>
+    <div class="bg-shape bg-shape-2" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="top-nav" aria-label="Huvudnavigation">
+            <a href="index.html">Hem</a>
+            <a href="services.html">Tjänster</a>
+            <a href="training.html" class="active">Träning</a>
+            <a href="gallery.html">Galleri</a>
+            <a href="blog.html">Blogg</a>
+            <a href="contact.html">Kontakt</a>
+        </nav>
+        <section class="page-hero">
+            <p class="kicker">Training</p>
+            <h1>Träning</h1>
+        </section>
+    </header>
+
+    <main>
+        <section class="panel">
+            <p>Fyll i de pass du önskar delta i.</p>
+            <form class="form-stack" action="#" method="post">
+                <label for="trainingdate">Datum för träning:</label>
+                <input type="date" id="trainingdate" name="trainingdate">
+
+                <label for="trainingtime">Tid för träning:</label>
+                <input type="time" id="trainingtime" name="trainingtime">
+
+                <label for="trainingtype">Typ av träning:</label>
+                <input type="text" id="trainingtype" name="trainingtype" placeholder="Exempel: Intervallträning">
+
+                <label for="location">Plats:</label>
+                <input type="text" id="location" name="location" placeholder="Exempel: Banan">
+
+                <button type="submit">Lägg till träning</button>
+            </form>
+        </section>
+
+        <section class="panel">
+            <h2>Planerade träningspass</h2>
+            <p>Här är en lista över kommande träningspass:</p>
+            <p>Observera att tider och platser kan ändras. Håll utkik på vår hemsida för uppdateringar.</p>
+            <p>För att boka ett träningspass, vänligen kontakta oss via vårt kontaktformulär.</p>
+            <p>Vi ser fram emot att träna tillsammans!</p>
+            <p>För mer information, besök vår <a href="services.html">tjänstesida</a>.</p>
+
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Datum</th>
+                        <th>Tid</th>
+                        <th>Träningspass</th>
+                        <th>Plats</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10 augusti 2025</td>
+                        <td>10:00</td>
+                        <td>Intervallträning</td>
+                        <td>Banan</td>
+                    </tr>
+                    <tr>
+                        <td>12 augusti 2025</td>
+                        <td>14:00</td>
+                        <td>Skogstur</td>
+                        <td>Skogen</td>
+                    </tr>
+                    <tr>
+                        <td>15 augusti 2025</td>
+                        <td>09:00</td>
+                        <td>Teknikträning</td>
+                        <td>Hemma</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 The Outlaws Club</p>
+    </footer>
+</body>
+</html>
