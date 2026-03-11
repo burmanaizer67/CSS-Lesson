@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jämför Versioner</title>
+    <style>
+        :root {
+            --bg: #f4efe6;
+            --text: #1e1b16;
+            --card: #fffaf3;
+            --border: #d9c7ac;
+            --accent: #005f73;
+            --accent-2: #bc6c25;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            font-family: "Avenir Next", "Segoe UI", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 15% 10%, rgba(0, 95, 115, 0.12), transparent 45%),
+                radial-gradient(circle at 85% 90%, rgba(188, 108, 37, 0.14), transparent 42%),
+                linear-gradient(140deg, #f8f3ea 0%, #f4efe6 55%, #ece5da 100%);
+            padding: 1rem;
+        }
+
+        .card {
+            width: min(760px, 100%);
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+            padding: clamp(1rem, 2.5vw, 2rem);
+        }
+
+        h1 {
+            margin: 0 0 0.5rem;
+            font-size: clamp(1.4rem, 4vw, 2.2rem);
+        }
+
+        p {
+            margin: 0 0 1rem;
+            line-height: 1.6;
+        }
+
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 0.75rem 1rem;
+            border-radius: 999px;
+            font-weight: 700;
+            border: 1px solid transparent;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+        }
+
+        .btn-original {
+            background: var(--accent);
+            color: #ffffff;
+        }
+
+        .btn-modern {
+            background: var(--accent-2);
+            color: #ffffff;
+        }
+
+        .links {
+            margin-top: 1rem;
+            font-size: 0.95rem;
+        }
+
+        .links a {
+            color: var(--accent);
+        }
+    </style>
+</head>
+<body>
+    <main class="card">
+        <h1>Jämför Original och Modern</h1>
+        <p>
+            Öppna båda versionerna och jämför design, typografi och layout sida vid sida.
+        </p>
+        <div class="actions">
+            <a class="btn btn-original" href="index.html">Öppna Original</a>
+            <a class="btn btn-modern" href="MODERN-CSS/index.html">Öppna Modern</a>
+        </div>
+        <div class="links">
+            Publika länkar efter GitHub Pages:
+            <a href="https://burmanaizer67.github.io/CSS-Lesson/">Original</a>
+            och
+            <a href="https://burmanaizer67.github.io/CSS-Lesson/MODERN-CSS/">Modern</a>
+        </div>
+    </main>
+</body>
+</html>
