@@ -13,3 +13,9 @@ Detta repository innehåller två versioner av webbplatsen:
 ## Snabblankar
 
 - Modern-only branch: https://github.com/burmanaizer67/CSS-Lesson/tree/modern-only
+
+## Publicerade sidor (GitHub Pages)
+
+- Original: https://burmanaizer67.github.io/CSS-Lesson/
+- Modern: https://burmanaizer67.github.io/CSS-Lesson/MODERN-CSS/
+- Jämförelse: https://burmanaizer67.github.io/CSS-Lesson/compare.html
